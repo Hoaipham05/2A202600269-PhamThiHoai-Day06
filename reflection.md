@@ -1,4 +1,4 @@
-# Báo Cáo Cá Nhân - Hoài
+# Báo Cáo Cá Nhân - Phạm Thị Hoài - 2A202600269
 **Dự án:** V-Triage AI - Trợ lý phân tuyến chuyên khoa Vinmec  
 **Nhóm:** 11 | **Ngày:** 09/04/2026
 
